@@ -80,7 +80,9 @@ xcodebuild -project xxx.xcodeproj -target targetname -configuration Release -sdk
 
 2、xcodebuild -exportArchive -archivePath archive包存储路径 -exportPath ipa包存储路径 -exportOptionsPlist 描述文件名称
 
-## 将自动打包命令脚本化(Python)
+## 将自动打包命令脚本化(Python)  
+
+[python脚本实现](https://github.com/iStone188/iStoneWiki)
 
 [参考一](http://stonedu.site/2016/08/17/iOS-本地打包工具/)
 
