@@ -11,7 +11,18 @@ git tag version1.0  (git tag 1.0)         :创建轻量级tag。
 git tag -a version1.0 -m "first version"  :带有信息的tag。
 
 git tag -s version1.0 -m "first version"  :带有签名的tag。前提是你有GPG私钥，把上面的a换成s就行了。除了可以为当前的进度添加tag，还可以为以前的commit添加tag：首先查看以前的commit：   git log --oneline
-
 假如有这样一个commit：5ac6794 update code    这样为他添加tag：git tag -a version1.15ac6794
 
-3、
+3、删除tag
+git tag -d version1.0   ：直接按名称删除
+
+4、验证tag
+如果你有CPG私钥的话就可以验证tag：
+git tag -v version1.0
+
+5、共享tag
+我们在执行git push的时候，tag是不会上传到服务器的，比如闲杂的GitHub，创建tag后 git push， 在GitHub网页上是看不到tag的， 为了共享这些tag，你必须这样：
+git push origin --tags
+
+6、检出(切换)tag
+git checkout tag-name
