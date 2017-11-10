@@ -25,6 +25,7 @@ git tag -v version1.0
 git push origin --tags
 
 _**以下也经常使用的tag命令：**_
+
 1、查看有哪些tag  ： git show tag-name
 
 2、切换（检出）tag ：git checkout tag-name
