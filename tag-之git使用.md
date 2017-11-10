@@ -7,5 +7,11 @@ git tag  ：列出所有tag。 这样列出的tag是按字母排序的，和创�
 
 2、创建tag
 git tag version1.0  (git tag 1.0)         :创建轻量级tag。 
+
 git tag -a version1.0 -m "first version"  :带有信息的tag。
-git tag -s version1.0 -m "first version"  :带有签名的tag。
+
+git tag -s version1.0 -m "first version"  :带有签名的tag。前提是你有GPG私钥，把上面的a换成s就行了。除了可以为当前的进度添加tag，还可以为以前的commit添加tag：首先查看以前的commit：   git log --oneline
+
+假如有这样一个commit：5ac6794 update code    这样为他添加tag：git tag -a version1.15ac6794
+
+3、
