@@ -24,5 +24,16 @@ git tag -v version1.0
 我们在执行git push的时候，tag是不会上传到服务器的，比如闲杂的GitHub，创建tag后 git push， 在GitHub网页上是看不到tag的， 为了共享这些tag，你必须这样：
 git push origin --tags
 
-6、检出(切换)tag
-git checkout tag-name
+_**以下也经常使用的tag命令：**_
+1、查看有哪些tag  ： git show tag-name
+
+2、切换（检出）tag ：git checkout tag-name
+
+3、打tag         ：git tag -a tag-name -m "tag信息"
+
+4、提交某个tag     ：git push origin tag-name
+
+5、提交所有tag     ：git push --tags
+
+6、为之前的提交提交tag   ：git tag -a tag-name commit-id
+
